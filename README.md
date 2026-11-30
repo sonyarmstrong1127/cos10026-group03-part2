@@ -43,4 +43,4 @@ The full history of who changed what is in the GitHub commit log and on the Jira
 - `process_eoi.php` cannot be opened directly – it redirects to `apply.php`.
 
 ## Acknowledgement of Generative AI use
-Claude (Anthropic) was used to help build the starter structure (include files, database script, page conversion), to write and explain `process_eoi.php`, `manage.php` and the database version of `about.php`, to write step-by-step guides for the team, and to find and fix bugs. The team reviewed and tested all code and can explain the parts each member worked on.
+Huy: Claude (Anthropic) was used to help build the starter structure (include files, database script, page conversion), to write and explain `process_eoi.php`, `manage.php` and the database version of `about.php`, to write step-by-step guides for the team, and to find and fix bugs. The team reviewed and tested all code and can explain the parts each member worked on.
