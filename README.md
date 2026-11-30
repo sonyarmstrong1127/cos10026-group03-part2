@@ -44,3 +44,5 @@ The full history of who changed what is in the GitHub commit log and on the Jira
 
 ## Acknowledgement of Generative AI use
 Huy: Claude (Anthropic) was used to help build the starter structure (include files, database script, page conversion), to write and explain `process_eoi.php`, `manage.php` and the database version of `about.php`, to write step-by-step guides for the team, and to find and fix bugs. The team reviewed and tested all code and can explain the parts each member worked on.
+
+Nghia: ChatGPT (OpenAI) provided guidance on connecting jobs.php to the database and implementing the search bar filter, as well as identifying and resolving syntax or query errors. Every piece of code was thoroughly tested and checked before being added to the project.
